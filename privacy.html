@@ -31,17 +31,24 @@
   <ul>
     <li>Your rules: organisation names, account codes or names, tracking categories and options.</li>
     <li>Whether automatic filling is on or off.</li>
+    <li>How many free fills you have used, and, if you activate one, your licence key and the result of its last check.</li>
   </ul>
   <p>These are kept in your browser's local extension storage (<code>chrome.storage.local</code>) on your computer. They are not synced to other devices and you can delete them at any time by deleting the rules or removing the extension.</p>
 
   <h2>What TrackFill sends</h2>
-  <p>Nothing. TrackFill makes no network requests. It has no servers, no accounts, no analytics, no advertising and no third-party code. No data from Xero or from your rules ever leaves your browser.</p>
+  <p>Nothing read from Xero and none of your rules ever leaves your browser.</p>
+  <p>The only network requests are licence checks. When you activate a licence key, and about once a week after that, TrackFill sends your licence key, TrackFill's seller identifier and the label "TrackFill for Xero (Chrome)" to <a href="https://polar.sh">Polar</a> (polar.sh), the service that sells TrackFill licences, and receives whether the key is valid. If you remove the licence, TrackFill tells Polar to free that activation.</p>
+  <p>TrackFill has no servers of its own, no analytics, no advertising and no third-party code.</p>
+
+  <h2>Buying a licence</h2>
+  <p>Licences are bought on Polar's checkout page. Polar handles payment and your billing details under its own privacy policy. TrackFill never sees your payment details.</p>
 
   <h2>Sharing and selling</h2>
-  <p>TrackFill does not sell, share or transfer any data, because it does not collect any.</p>
+  <p>TrackFill does not sell, share or transfer any data. Licence checks go to Polar only, for the purpose described above.</p>
 
   <h2>Changes</h2>
-  <p>If a future version needs to handle data differently, for example to check a paid licence, this policy will be updated before that version is released, and the change will be described here.</p>
+  <p>If a future version needs to handle data differently, this policy will be updated before that version is released, and the change will be described here.</p>
+  <p>11 December 2026: added licence checks with Polar.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:prime26dev@gmail.com">prime26dev@gmail.com</a></p>

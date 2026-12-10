@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Thanks for buying TrackFill</title>
+  <style>
+    body { margin: 0; background: #eef5f1; color: #12241d; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 640px; margin: 64px auto; padding: 0 24px; }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    h1 { margin: 0; font-size: 32px; letter-spacing: -0.3px; }
+    .lead { color: #3d5249; margin: 6px 0 28px; }
+    ol { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 14px; }
+    li { counter-increment: step; background: #fff; border: 1px solid #cfdcd5; border-radius: 12px; padding: 18px 20px 18px 64px; position: relative; }
+    li::before {
+      content: counter(step); position: absolute; left: 18px; top: 18px; width: 30px; height: 30px; border-radius: 50%;
+      background: #0b6e55; color: #c6f432; font-weight: 700; display: grid; place-items: center; font-size: 15px;
+    }
+    li strong { display: block; margin-bottom: 2px; }
+    li span { color: #3d5249; font-size: 16px; }
+    a { color: #0b6e55; font-weight: 600; }
+    code { background: #eef5f1; padding: 1px 6px; border-radius: 5px; font-size: 15px; }
+    .help { margin-top: 28px; color: #3d5249; font-size: 16px; }
+    footer { margin-top: 36px; font-size: 13px; color: #5b6676; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg width="56" height="56" viewBox="0 0 128 128" aria-hidden="true"><rect x="16" y="16" width="96" height="96" rx="22" fill="#0B6E55"/><g transform="rotate(-40 64 64)"><rect x="24" y="53" width="16" height="5" rx="2.5" fill="#C6F432"/><rect x="18" y="61.5" width="22" height="5" rx="2.5" fill="#C6F432"/><rect x="26" y="70" width="14" height="5" rx="2.5" fill="#C6F432"/><path d="M104 64 L90 47 H54 Q48 47 48 53 V75 Q48 81 54 81 H90 Z" fill="#fff"/><circle cx="88" cy="64" r="5" fill="#0B6E55"/></g></svg>
+    <h1>Thanks for buying TrackFill!</h1>
+  </div>
+  <p class="lead">Your licence is ready. It takes less than a minute to switch it on.</p>
+
+  <ol>
+    <li>
+      <strong>Copy your licence key</strong>
+      <span>It starts with <code>TRACKFILL-</code>. You'll find it in the email from Polar, our payment provider, and in your <a id="portal" href="https://polar.sh/ademcan/portal" target="_blank" rel="noopener">customer portal</a>.</span>
+    </li>
+    <li>
+      <strong>Open TrackFill's settings</strong>
+      <span>Click the TrackFill icon in Chrome's toolbar, then <em>Rules and settings</em>. Can't see the icon? Click the puzzle piece and pin TrackFill.</span>
+    </li>
+    <li>
+      <strong>Paste the key under "Licence" and click Activate</strong>
+      <span>You'll see "Licensed" with the end of your key. One licence works on two browsers.</span>
+    </li>
+  </ol>
+
+  <p class="help">Something not working? Email <a href="mailto:prime26dev@gmail.com">prime26dev@gmail.com</a> and we'll sort it out.</p>
+  <footer>TrackFill is an independent tool. It is not affiliated with, endorsed or sponsored by Xero Limited. <a href="privacy.html">Privacy policy</a></footer>
+</main>
+<script>
+  // Test purchases (Polar sandbox) come back with ?sandbox=1: point to the sandbox portal.
+  if (new URLSearchParams(location.search).get('sandbox') === '1') {
+    document.getElementById('portal').href = 'https://sandbox.polar.sh/ademcan/portal';
+  }
+</script>
+</body>
+</html>
